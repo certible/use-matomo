@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/certible/use-matomo/compare/v1.3.0...v1.3.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** run shared workflows with least privilege ([#41](https://github.com/certible/use-matomo/issues/41)) ([ac41a0d](https://github.com/certible/use-matomo/commit/ac41a0d511ed2b943a6c9023a0b93d984e56363e))
+
 ## [1.3.0](https://github.com/certible/use-matomo/compare/v1.2.2...v1.3.0) (2026-11-09)
 
 
